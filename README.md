@@ -1,9 +1,3 @@
-# Release Program Core Code
-
-Core computational code for the release-program study. This repository is limited to the research-analysis pipeline itself: data ingestion, harmonization, descriptor construction, phase proposal, program fitting, benchmarking, phase editing, PBPK coupling, synthetic benchmarking and robustness analysis.
-
-Only source files under `code/pipeline/` are part of the archived code release. The repository intentionally excludes raw third-party data, processed result tables, logs, generated figures, manuscript DOCX/PDF files, manuscript-building scripts and other submission-package utilities. Data sources and generated artifacts are described in the manuscript Supplementary Information.
-
 ## Main Pipeline Entry Points
 
 - `code/pipeline/00_audit_inputs.py` through `21_stage6_extended_benchmarks.py`: staged computational workflow.
