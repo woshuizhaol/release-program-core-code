@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.so
+.DS_Store
+._*
+
+# Data and generated analysis outputs are intentionally excluded.
+data/
+results/
+logs/
+run/
+figures/
+output/
+manuscripts/
+docs/
+refs/
+
+# Non-core local project code should not be added to this public archive.
+code/analysis/
+code/figures/
+notebooks/
+
+# Local environments and credentials.
+env/
+.venv/
+*.env
+*.token
+*token*
